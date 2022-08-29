@@ -97,6 +97,8 @@ msgid ""
 "By popular demand, the \"highlighter\" tool is now enabled by default, and "
 "the message dialog to warn you about the release notes is less intrusive."
 msgstr ""
+"Jendeak eskatuta, \"nabarmendu\" tresna lehenespenez gaituta dago orain, eta "
+"argitalpen-oharrei buruzko mezuen elkarrizketa-koadroa ez da hain intrusiboa".
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
@@ -449,12 +451,12 @@ msgstr "Jarraitu fotograma-tasa"
 #: src/ui/app-menus.ui
 #, fuzzy
 msgid "Dark theme variant"
-msgstr "Gaiaren aldaera"
+msgstr "Gai ilunaren aldaera"
 
 #: src/ui/app-menus.ui
 #, fuzzy
 msgid "Show the menu-bar"
-msgstr "Trukatu aurrebista"
+msgstr "Erakutsi menu-barra"
 
 #: src/ui/app-menus.ui
 msgid "Hide toolbars"
@@ -520,7 +522,7 @@ msgstr "HSL moduak"
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
 #: src/optionsbars/classic/optionsbar-operator-menus.ui
 msgid "Hue only"
-msgstr "Ñabardura bakarrik"
+msgstr "Tonua bakarrik"
 
 #. Context: a possible way to apply the color to the canvas
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
@@ -532,7 +534,7 @@ msgstr "Saturazioa bakarrik"
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
 #: src/optionsbars/classic/optionsbar-operator-menus.ui
 msgid "Hue and saturation"
-msgstr "Ñabardura eta saturazioa"
+msgstr "Tonua eta saturazioa"
 
 #. Context: a possible way to apply the color to the canvas
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
@@ -651,7 +653,7 @@ msgstr "Pantaila osoko moduaren gainek laguntza"
 
 #: src/ui/app-menus.ui
 msgid "Help about classic tools"
-msgstr "Tresnen gaineko laguntza"
+msgstr "Tresna klasikoen gaineko laguntza"
 
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar-color-popover.ui
 msgid "Help about colors"
@@ -699,7 +701,7 @@ msgstr "%100"
 
 #: src/ui/minimap.ui src/ui/shortcuts.ui
 msgid "Maximum zoom"
-msgstr ""
+msgstr "Gehienezko zooma"
 
 #: src/ui/new-image-dialog.ui src/ui/properties.ui
 #: src/optionsbars/transform/optionsbar-crop.ui
@@ -846,7 +848,7 @@ msgstr "Itxi uneko irudia"
 #: src/ui/shortcuts.ui
 #, fuzzy
 msgid "Open the tool options menu"
-msgstr "Ireki aukeren menua"
+msgstr "Ireki tresnen aukeren menua"
 
 #: src/ui/shortcuts.ui
 msgid "Back to previous tool"
@@ -914,7 +916,7 @@ msgstr "Ukipen keinuak"
 #: src/ui/window.ui src/deco_manager.py
 #, fuzzy
 msgid "Loading…"
-msgstr "Kargatzen %s"
+msgstr "Kargatzen…"
 
 #: src/ui/window.ui
 msgid "Exit fullscreen"
@@ -1143,7 +1145,7 @@ msgstr "Borragoma"
 #. highlight text, for example in screenshots
 #: src/preferences.py src/tools/classic_tools/tool_highlight.py
 msgid "Highlighter"
-msgstr "Nabarmentzailea"
+msgstr "Nabarmenu"
 
 #: src/preferences.py src/tools/classic_tools/tool_brush.py
 #: src/tools/classic_tools/brushes/abstract_brush.py
@@ -1170,7 +1172,7 @@ msgstr "Hautapen librea"
 #. surrounding area made of white pixels.
 #: src/preferences.py src/tools/selection_tools/select_color.py
 msgid "Color selection"
-msgstr "Kolore hautaketa "
+msgstr "Kolore hautaketa"
 
 #. Context: this is a tool to pick a RGBA color in the image in order to
 #. use it to draw with other tools
@@ -1773,7 +1775,7 @@ msgstr "Izkinatik eskalatzean"
 #. Context for translations: "[Keep proportions only] when setting values manually"
 #: src/optionsbars/transform/optionsbar-scale.ui src/tools/ui/tool-scale.ui
 msgid "When setting values manually"
-msgstr ""
+msgstr "Balioak eskuz ezartzean"
 
 #. Context: an item in a menu whose title is "Keep proportions"
 #. Context for translations: "Never [keep proportions]"
@@ -1789,7 +1791,7 @@ msgstr "píxel"
 #: src/optionsbars/transform/optionsbar-scale.ui src/tools/ui/tool-scale.ui
 #, fuzzy
 msgid "Percentage"
-msgstr "ehunekoak"
+msgstr "Ehunekoak"
 
 #: src/optionsbars/transform/optionsbar-skew.ui
 msgid "Horizontal deformation"
@@ -1915,7 +1917,7 @@ msgstr "Ezkerreko luma"
 #: src/tools/ui/tool-brush.ui src/tools/classic_tools/brushes/brush_nib.py
 #, fuzzy
 msgid "Horizontal nib"
-msgstr "luma horizontala"
+msgstr "Luma horizontala"
 
 #: src/tools/ui/tool-eraser.ui src/tools/classic_tools/tool_eraser.py
 #: src/tools/classic_tools/tool_pencil.py
@@ -2207,7 +2209,7 @@ msgstr "Kurbaren aukerak"
 
 #: src/tools/classic_tools/tool_arc.py
 msgid "Draw a second segment to complete the curve"
-msgstr ""
+msgstr "Marraztu bigarren segmentu bat kurba osatzeko"
 
 #: src/tools/classic_tools/tool_arc.py src/tools/classic_tools/tool_line.py
 msgid "Dashed arrow"
@@ -2234,7 +2236,7 @@ msgstr "Pintzelaren aukerak"
 
 #: src/tools/classic_tools/tool_eraser.py
 msgid "Press <Shift> to erase a rectangle area instead"
-msgstr ""
+msgstr "Sakatu <Maius> eremu laukizuzen bat ezabatzeko"
 
 #: src/tools/classic_tools/tool_eraser.py
 msgid "Press <Shift> to erase a path instead"
@@ -2247,7 +2249,7 @@ msgstr "Aukera gehiago"
 
 #: src/tools/classic_tools/tool_highlight.py
 msgid "Press <Shift> to temporarily highlight on dark background instead"
-msgstr ""
+msgstr "Sakatu <Maius> atzeko plano ilunean aldi baterako nabarmentzeko"
 
 #: src/tools/classic_tools/tool_highlight.py
 msgid "Press <Shift> to temporarily highlight on light background instead"
