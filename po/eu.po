@@ -1,4 +1,3 @@
-
 # Basque translation of drawing.
 # This file is distributed under the same license as the drawing package.
 # Alexander Gabilondo <alexgabi@disroot.org>, 2021
@@ -7,20 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: drawing\n"
 "Report-Msgid-Bugs-To: github.com/maoschanz/drawing/issues/new/choose\n"
-"POT-Creation-Date: 2022-04-10 15:56+0200\n"
-"PO-Revision-Date: 2020-08-29 16:24+0200\n"
+"POT-Creation-Date: 2023-02-23 23:35+0100\n"
+"PO-Revision-Date: 2026-12-04 15:29+0100\n"
 "Last-Translator: Alexander Gabilondo <alexgabi@disroot.org>\n"
 "Language-Team: \n"
 "Language: eu\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.3\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
 
-#: data/com.github.maoschanz.drawing.desktop.in
-#: data/com.github.maoschanz.drawing.appdata.xml.in src/deco_manager.py
-#: src/main.py
+#: data/com.github.maoschanz.drawing.desktop.in data/com.github.maoschanz.drawing.appdata.xml.in
+#: src/deco_manager.py src/main.py
 msgid "Drawing"
 msgstr "Drawing"
 
@@ -34,16 +32,16 @@ msgstr "Marrazteko utilitate sinplea"
 #. Don't forget the semicolons.
 #: data/com.github.maoschanz.drawing.desktop.in
 msgid "Paint;Sketch;Pencil;"
-msgstr "Paint;Zirriborroa;Arkatza;"
+msgstr "Margotu;Zirriborroa;Arkatza;"
 
-#: data/com.github.maoschanz.drawing.desktop.in src/ui/app-menus.ui
-#: src/ui/shortcuts.ui src/ui/win-menus.ui src/window.py
+#: data/com.github.maoschanz.drawing.desktop.in src/ui/app-menus.ui src/ui/shortcuts.ui
+#: src/ui/win-menus.ui src/window.py
 msgid "New Window"
 msgstr "Leiho berria"
 
-#: data/com.github.maoschanz.drawing.desktop.in src/ui/app-menus.ui
-#: src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/toolbar.ui
-#: src/ui/toolbar-symbolic.ui src/ui/window.ui src/ui/win-menus.ui
+#: data/com.github.maoschanz.drawing.desktop.in src/ui/app-menus.ui src/ui/headerbar.ui
+#: src/ui/headerbar-eos.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/ui/window.ui
+#: src/ui/win-menus.ui
 msgid "New Image"
 msgstr "Irudi berria"
 
@@ -60,127 +58,182 @@ msgstr "Editatu pantaila-argazkiak edo memeak"
 #. IMPORTANT: complete description of the application (1/3)
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"This basic image editor can resize, crop, or rotate an image, apply simple "
-"filters, insert or censor text, and manipulate a selected portion of the "
-"picture (cut/copy/paste/drag/…)"
+"This basic image editor can resize, crop, or rotate an image, apply simple filters, insert or "
+"censor text, and manipulate a selected portion of the picture (cut/copy/paste/drag/…)"
 msgstr ""
-"Oinarrizko irudi-editore honek irudi baten tamaina aldatu, moztu edo biratu "
-"dezake,iragazkiak aplikatu, testua txertatu eta irudiaren zati bat "
-"manipulatu(moztu/kopiatu/itsatsi/arrastatu/...)"
+"Oinarrizko irudi-editore honek irudi baten tamaina aldatu, moztu edo biratu dezake,iragazkiak "
+"aplikatu, testua txertatu eta irudiaren zati bat manipulatu(moztu/kopiatu/itsatsi/"
+"arrastatu/...)"
 
 #. IMPORTANT: complete description of the application (2/3)
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"And of course, you can draw! Using tools such as the pencil, the straight "
-"line, the curve tool, many shapes, several brushes, and their various colors "
-"and options."
+"And of course, you can draw! Using tools such as the pencil, the straight line, the curve "
+"tool, many shapes, several brushes, and their various colors and options."
 msgstr ""
-"Eta, noski, marraztu dezakezu! Erabili dezakezu hainbat tresna: arkatza, "
-"lerro zuzena, kurba, forma asko, hainbat pintzel kolore eta aukeraanitzekin."
+"Eta, noski, marraztu dezakezu! Erabili dezakezu hainbat tresna: arkatza, lerro zuzena, kurba, "
+"forma asko, hainbat pintzel kolore eta aukeraanitzekin."
 
 #. IMPORTANT: complete description of the application (3/3)
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid "Supported file types include PNG, JPEG and BMP."
 msgstr "Onartutako fitxategi motak PNG, JPEG eta BMP dira."
 
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"Version 1.2.0 improves the transformation tools: their previews are now consistently applied "
+"when you change the active tool without clicking on \"apply\"."
+msgstr ""
+"1.2.0 bertsioak eraldaketa-tresnak hobetzen ditu: haien aurrebistak orainetengabe aplikatzen "
+"dira tresna aktiboa aldatzean klik egin gabe\"aplikatu\"."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"The text tool is more intuitive to use, with distinct areas on the canvas to edit, move and "
+"insert the text."
+msgstr ""
+"Testu-tresna erabiltzeko intuitiboagoa da, ohialean eremu ezberdinekin editatu, mugitu eta "
+"testua txertatzeko."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"A former option of the paint bucket tool, which didn't belong there, has been improved and "
+"moved to the eraser tool."
+msgstr "Pintura-ontzi tresnaren lehen aukera batek, ez zegokiona,"
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"Transparency is henceforth correctly preserved when the \"skew\" tool expands the canvas with "
+"a solid color."
+msgstr "Gardentasuna behar bezala gordeko da aurrerantzean \" okertu \" tresna "
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid "You can now adjust the position of the canvas when you're cropping it."
+msgstr "Orain ohialaren posizioa doitu dezakezu mozten duzunean\""
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"The option to use a color editor by default has been moved from the main window to the "
+"preferences window, and its bug has been fixed."
+msgstr ""
+"Kolore-editorea lehenespenez erabiltzeko aukera nagusitik mugitu dahobespenen leihora, eta "
+"bere akatsa konpondu da."
+
 #. very generic release notes i use for ALL minor updates, please
 #. translate this one!
 #: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"Version 1.0.1 features several minor bug fixes, and various new translations."
-msgstr ""
-"1.0.1 bertsioak errore txiki batzuen zuzenketa eta itzulpen berriak biltzen "
-"ditu."
+msgid "Version 1.0.2 features several minor bug fixes, and various new translations."
+msgstr "1.0.2 bertsioak errore txiki batzuen zuzenketa eta itzulpen berriak biltzen ditu."
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"By popular demand, the \"highlighter\" tool is now enabled by default, and "
-"the message dialog to warn you about the release notes is less intrusive."
+"Saving the image should be more reliable, especially when replacing the transparent pixels "
+"with a solid color. Pictures are now automatically reloaded from the disk after being saved."
 msgstr ""
-"Jendeak eskatuta, \"nabarmendu\" tresna lehenespenez gaituta dago orain, eta "
-"argitalpen-oharrei buruzko mezuen elkarrizketa-koadroa ez da hain intrusiboa".
+"Irudia gordetzeak fidagarriagoa izan beharko luke, batez ere pixel gardenak kolore solidoko "
+"pixelekin ordezkatzen direnean . Irudiak automatikokibirkargatzen dira diskotik gorde ondoren."
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"The main improvement in this update is the zoom workflow: since the version "
-"1.0.0 it's possible to zoom in very deep, but the process was very slow, and "
-"the view didn't stay well centered around the mouse pointer; and once at "
-"2000%%, scrolling up or down, or left or right, was quite violent. These "
-"problems should all have disappeared in this new version!"
+"The user interface of the \"select\" tool changed, as well as the keyboard shortcuts to "
+"change tab."
+msgstr "\"hautatu\" tresnaren erabiltzailearen interfazea aldatu da, baita ere "
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid "A small rendering issue when previewing a blur filter has also been fixed."
+msgstr "Lausotze-iragazkiaren aurrebistan errendatze arazo txiki bat ere konpondu da."
+
+#. very generic release notes i use for ALL minor updates, please
+#. translate this one!
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid "Version 1.0.1 features several minor bug fixes, and various new translations."
+msgstr "1.0.1 bertsioak errore txiki batzuen zuzenketa eta itzulpen berriak biltzen ditu."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"By popular demand, the \"highlighter\" tool is now enabled by default, and the message dialog "
+"to warn you about the release notes is less intrusive."
+msgstr ""
+"Komunitatearen eskaeraren arabera, \"nabarmendu\" tresna lehenespenez gaituta dago orain, eta "
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"The main improvement in this update is the zoom workflow: since the version 1.0.0 it's "
+"possible to zoom in very deep, but the process was very slow, and the view didn't stay well "
+"centered around the mouse pointer; and once at 2000%%, scrolling up or down, or left or "
+"right, was quite violent. These problems should all have disappeared in this new version!"
+msgstr ""
+"Eguneratze honen hobekuntza nagusia zoom lan-fluxua da: 1.0.0 bertsiotikzooma oso sakona egin "
+"daiteke, baina prozesua oso motela izan zen, etaikuspegia ez zegoen saguaren erakuslearen "
+"inguruan ondo zentratuta; eta behin% 2000, gora edo behera, edo ezkerrera edo eskuinera "
+"mugitzea nahiko bortitza izan zen. Arazo guzti hauek desagertu beharko lirateke bertsio berri "
+"honetan!"
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"Incorrect command line parsing when using the app outside of a flatpak sandbox has also been "
+"fixed."
+msgstr "Komando-lerroaren analisia okerra aplikazioa flatpaketik kanpo erabiltzean"
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"For users on elementary OS, a small issue concerning window resizing has been mended too."
+msgstr ""
+"Elementary OS duten erabiltzaileentzat, leihoen tamaina aldatzeari buruzko arazo txiki bat"
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"Version 1.0.0 improves rendering performance, which is visible when editing large images with "
+"a poor CPU."
+msgstr ""
+"1.0.0 bertsioak errendatze-errendimendua hobetzen du, PUZ eskas baten bidez irudi handiak "
+"editatzean nabaritzen dena."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"You can now use the new \"skew\" tool, to tilt an image from a rectangle to a parallelogram. "
+"Such a deformation can be applied horizontally or vertically."
+msgstr ""
+"Orain \"okertu\" tresna berria erabil dezakezu irudi bat laukizuzen batetik paralelogramo "
+"batera okertzeko. Deformazio hori horizontalean edo bertikalean aplika daiteke."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid ""
+"You can select tools with keyboard accelerators (Alt+letter). This may not work yet with "
+"languages using a non-latin alphabet."
+msgstr ""
+"Teklatu azeleragailuekin tresnak hauta ditzakezu (Alt+letra). Baliteke honek oraindik ez "
+"funtzionatzea latindarra ez den alfabetoa erabiltzen duten hizkuntzekin."
+
+#: data/com.github.maoschanz.drawing.appdata.xml.in
+msgid "Zooming very deep is now possible, and the rendering will be very crisp, even at 2000%%."
 msgstr ""
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"Incorrect command line parsing when using the app outside of a flatpak "
-"sandbox has also been fixed."
+"Pressing \"ctrl\" will display the cursor coordinates in a tooltip. If you do it while using "
+"a tool, it may display additional data, for example the dimensions of the shape you're "
+"drawing!"
 msgstr ""
+"\"ctrl\" sakatzean kurtsorearen koordenatuak bistaratuko dira. Tresna bat erabiltzen duzun "
+"bitartean egiten baduzu, baliteke datu gehigarriak bistaratzea, adibidez marrazten ari zaren "
+"formaren neurriak!"
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"For users on elementary OS, a small issue concerning window resizing has "
-"been mended too."
+"Pressing \"shift\", or \"alt\" when using a tool enables specific options, such as locking "
+"the direction for the \"line\" tool, or changing the filling style of a shape."
 msgstr ""
+"Tresna bat erabiltzean \"shift\", edo \"alt\" sakatzean aukera zehatzak gaitzen dira, hala "
+"nola, \"lerroa\" tresnaren norabidea blokeatzea edo forma baten betetze estiloa aldatzea."
 
 #: data/com.github.maoschanz.drawing.appdata.xml.in
 msgid ""
-"Version 1.0.0 improves rendering performance, which is visible when editing "
-"large images with a poor CPU."
+"Using the \"scale\" tool, you may optionally set the new size as a relative percentage rather "
+"than an absolute value in pixels."
 msgstr ""
-"1.0.0 bertsioak errendatze-errendimendua hobetzen du, PUZ eskas baten bidez "
-"irudi handiak editatzean nabaritzen dena."
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"You can now use the new \"skew\" tool, to tilt an image from a rectangle to "
-"a parallelogram. Such a deformation can be applied horizontally or "
-"vertically."
-msgstr ""
-"Orain \"okertu\" tresna berria erabil dezakezu irudi bat laukizuzen batetik "
-"paralelogramo batera okertzeko. Deformazio hori horizontalean edo "
-"bertikalean aplika daiteke"
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"You can select tools with keyboard accelerators (Alt+letter). This may not "
-"work yet with languages using a non-latin alphabet."
-msgstr ""
-"Teklatu azeleragailuekin tresnak hauta ditzakezu (Alt+letra). Baliteke honek "
-"oraindik ez funtzionatzea latindarra ez den alfabetoa erabiltzen duten "
-"hizkuntzekin."
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"Zooming very deep is now possible, and the rendering will be very crisp, "
-"even at 2000%%."
-msgstr ""
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"Pressing \"ctrl\" will display the cursor coordinates in a tooltip. If you "
-"do it while using a tool, it may display additional data, for example the "
-"dimensions of the shape you're drawing!"
-msgstr ""
-"\"ctrl\" sakatzean kurtsorearen koordenatuak bistaratuko dira. Tresna bat "
-"erabiltzen duzun bitartean egiten baduzu, baliteke datu gehigarriak "
-"bistaratzea, adibidez marrazten ari zaren formaren neurriak!"
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"Pressing \"shift\", or \"alt\" when using a tool enables specific options, "
-"such as locking the direction for the \"line\" tool, or changing the filling "
-"style of a shape."
-msgstr ""
-"Tresna bat erabiltzean \"shift\", edo \"alt\" sakatzean aukera zehatzak "
-"gaitzen dira, hala nola, \"lerroa\" tresnaren norabidea blokeatzea edo forma "
-"baten betetze estiloa aldatzea."
-
-#: data/com.github.maoschanz.drawing.appdata.xml.in
-msgid ""
-"Using the \"scale\" tool, you may optionally set the new size as a relative "
-"percentage rather than an absolute value in pixels."
-msgstr ""
-"\"Eskala\" tresna erabiliz, aukeran ezar dezakezu tamaina berria portzentaje "
-"erlatibo gisa eta ez pixeletan balio absolutu gisa."
+"\"Eskala\" tresna erabiliz, aukeran ezar dezakezu tamaina berria portzentaje erlatibo gisa "
+"eta ez pixeletan balio absolutu gisa."
 
 #. Caption of a screenshot, for appstores
 #: data/com.github.maoschanz.drawing.appdata.xml.in
@@ -206,8 +259,7 @@ msgstr "\"irudi berria\" menu irekia"
 msgid "File"
 msgstr "Fitxategia"
 
-#: src/ui/app-menus.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
-#: src/ui/win-menus.ui
+#: src/ui/app-menus.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/ui/win-menus.ui
 msgid "Open an image"
 msgstr "Ireki irudi bat"
 
@@ -239,9 +291,8 @@ msgstr "Irudiaren propietateak"
 msgid "Reset canvas"
 msgstr "Berrezarri oihala"
 
-#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui
-#: src/ui/shortcuts.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
-#: src/saving_manager.py
+#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/shortcuts.ui
+#: src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/saving_manager.py
 msgid "Save"
 msgstr "Gorde"
 
@@ -255,8 +306,7 @@ msgstr "Gorde gardentasunik gabe"
 msgid "Prepare as NFT…"
 msgstr "Prestatu NFT gisa…"
 
-#: src/ui/app-menus.ui src/ui/headerbar-eos.ui src/ui/win-menus.ui
-#: src/saving_manager.py
+#: src/ui/app-menus.ui src/ui/headerbar-eos.ui src/ui/win-menus.ui src/saving_manager.py
 msgid "Save as…"
 msgstr "Gorde honela…"
 
@@ -265,13 +315,12 @@ msgstr "Gorde honela…"
 msgid "Export as…"
 msgstr "Esportatu honela…"
 
-#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/toolbar.ui
-#: src/ui/toolbar-symbolic.ui src/ui/win-menus.ui
-msgid "Copy to clipboard"
-msgstr "Kopiatu arbelera"
-
-#: src/ui/app-menus.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
+#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
 #: src/ui/win-menus.ui
+msgid "Copy to clipboard"
+msgstr "Kopiatu arbelean"
+
+#: src/ui/app-menus.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/ui/win-menus.ui
 msgid "Print"
 msgstr "Inprimatu"
 
@@ -291,21 +340,19 @@ msgstr "Itxi leiho guztiak"
 msgid "Edit"
 msgstr "Editatu"
 
-#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui
-#: src/ui/shortcuts.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
-#: src/deco_manager.py
+#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/shortcuts.ui
+#: src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/deco_manager.py
 msgid "Undo"
 msgstr "Desegin"
 
-#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui
-#: src/ui/shortcuts.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
-#: src/deco_manager.py
+#: src/ui/app-menus.ui src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/shortcuts.ui
+#: src/ui/toolbar.ui src/ui/toolbar-symbolic.ui src/deco_manager.py
 msgid "Redo"
 msgstr "Berregin"
 
 #: src/ui/app-menus.ui
 msgid "Rebuild from history"
-msgstr "Leheneratu historialetik"
+msgstr "Leheneratu historiatik"
 
 #: src/ui/app-menus.ui src/ui/selection-manager.ui src/ui/shortcuts.ui
 #: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
@@ -327,20 +374,17 @@ msgstr "Kopiatu"
 msgid "Delete"
 msgstr "Ezabatu"
 
-#: src/ui/app-menus.ui src/ui/selection-manager.ui src/ui/shortcuts.ui
-#: src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
-#: src/optionsbars/selection/optionsbar-selection.ui
+#: src/ui/app-menus.ui src/ui/selection-manager.ui src/ui/shortcuts.ui src/ui/toolbar.ui
+#: src/ui/toolbar-symbolic.ui src/optionsbars/selection/optionsbar-selection.ui
 msgid "Paste"
 msgstr "Itsatsi"
 
-#: src/ui/app-menus.ui src/ui/selection-manager.ui src/ui/toolbar.ui
-#: src/ui/toolbar-symbolic.ui src/window.py
-#: src/optionsbars/selection/optionsbar-selection.ui
+#: src/ui/app-menus.ui src/ui/selection-manager.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
+#: src/window.py src/optionsbars/selection/optionsbar-selection.ui
 msgid "Import"
 msgstr "Inportatu"
 
-#: src/ui/app-menus.ui src/ui/preferences.ui src/ui/win-menus.ui
-#: src/preferences.py
+#: src/ui/app-menus.ui src/ui/preferences.ui src/ui/win-menus.ui src/preferences.py
 msgid "Preferences"
 msgstr "Hobespenak"
 
@@ -348,9 +392,10 @@ msgstr "Hobespenak"
 msgid "View"
 msgstr "Ikusi"
 
-#: src/ui/app-menus.ui
-msgid "Show the preview"
-msgstr "Erakutsi aurrebista"
+#: src/ui/app-menus.ui src/optionsbars/classic/optionsbar-classic.ui
+#: src/optionsbars/selection/optionsbar-selection.ui
+msgid "Preview"
+msgstr "Aurrebista"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui src/preferences.py
 msgid "Zoom"
@@ -362,22 +407,19 @@ msgstr "Zoomik egokiena"
 
 #: src/ui/app-menus.ui src/ui/minimap.ui src/ui/shortcuts.ui src/ui/toolbar.ui
 #: src/ui/toolbar-symbolic.ui src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-scale.ui
-#: src/optionsbars/transform/optionsbar-skew.ui
+#: src/optionsbars/transform/optionsbar-scale.ui src/optionsbars/transform/optionsbar-skew.ui
 msgid "Zoom Out"
 msgstr "Txikiagotu"
 
-#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/toolbar.ui
-#: src/ui/toolbar-symbolic.ui src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-scale.ui
+#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
+#: src/optionsbars/transform/optionsbar-crop.ui src/optionsbars/transform/optionsbar-scale.ui
 #: src/optionsbars/transform/optionsbar-skew.ui
 msgid "Original Zoom"
 msgstr "Jatorrizko tamaina"
 
 #: src/ui/app-menus.ui src/ui/minimap.ui src/ui/shortcuts.ui src/ui/toolbar.ui
 #: src/ui/toolbar-symbolic.ui src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-scale.ui
-#: src/optionsbars/transform/optionsbar-skew.ui
+#: src/optionsbars/transform/optionsbar-scale.ui src/optionsbars/transform/optionsbar-skew.ui
 msgid "Zoom In"
 msgstr "Handiagotu"
 
@@ -389,19 +431,19 @@ msgstr "Kokapena"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go Left"
-msgstr "Ezkerretara"
+msgstr "Joan ezkerrera"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go Up"
-msgstr "Gora"
+msgstr "Joan gora"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go Down"
-msgstr "Behera"
+msgstr "Joan behera"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go Right"
-msgstr "Eskuinera"
+msgstr "Joan eskuinera"
 
 #. Context: this action scrolls to the left end of the
 #. canvas. The "go left" action only goes a few centimeters
@@ -415,14 +457,14 @@ msgstr "Joan ezkerreko muturrera"
 #. this one goes all the way to the top.
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go to the top"
-msgstr "Goraino joan"
+msgstr "Joan goraino"
 
 #. Context: this action scrolls to the bottom of the canvas
 #. The "go down" action only goes a few centimeters down,
 #. but this one goes all the way to the bottom.
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Go to the bottom"
-msgstr "Beheraino joan"
+msgstr "Joan beheraino"
 
 #. Context: this action scrolls to the right end of the
 #. canvas. The "go right" action only goes a few centimeters
@@ -433,11 +475,11 @@ msgstr "Joan eskuineko muturrera"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Tab at the left"
-msgstr "Ezkerreko fitxa"
+msgstr "Ezkerreko fitxara"
 
 #: src/ui/app-menus.ui src/ui/shortcuts.ui
 msgid "Tab at the right"
-msgstr "Eskuineko fitxa"
+msgstr "Eskuineko fitxara"
 
 #: src/ui/app-menus.ui
 msgid "Refresh"
@@ -449,12 +491,10 @@ msgid "Track framerate"
 msgstr "Jarraitu fotograma-tasa"
 
 #: src/ui/app-menus.ui
-#, fuzzy
 msgid "Dark theme variant"
-msgstr "Gai ilunaren aldaera"
+msgstr "Gaiaren aldaera iluna"
 
 #: src/ui/app-menus.ui
-#, fuzzy
 msgid "Show the menu-bar"
 msgstr "Erakutsi menu-barra"
 
@@ -478,8 +518,7 @@ msgstr "Editatu kolore nagusia…"
 msgid "Edit Secondary Color…"
 msgstr "Editatu bigarren kolorea…"
 
-#: src/ui/app-menus.ui src/ui/shortcuts.ui
-#: src/optionsbars/classic/optionsbar-classic.ui
+#: src/ui/app-menus.ui src/ui/shortcuts.ui src/optionsbars/classic/optionsbar-classic.ui
 msgid "Exchange colors"
 msgstr "Trukatu koloreak"
 
@@ -522,7 +561,7 @@ msgstr "HSL moduak"
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
 #: src/optionsbars/classic/optionsbar-operator-menus.ui
 msgid "Hue only"
-msgstr "Tonua bakarrik"
+msgstr "Ñabardura bakarrik"
 
 #. Context: a possible way to apply the color to the canvas
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
@@ -534,7 +573,7 @@ msgstr "Saturazioa bakarrik"
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
 #: src/optionsbars/classic/optionsbar-operator-menus.ui
 msgid "Hue and saturation"
-msgstr "Tonua eta saturazioa"
+msgstr "Ñabardura eta saturazioa"
 
 #. Context: a possible way to apply the color to the canvas
 #: src/ui/app-menus.ui src/optionsbars/classic/optionsbar_color_popover.py
@@ -578,12 +617,10 @@ msgid "Previous tool"
 msgstr "Aurreko tresna"
 
 #: src/ui/app-menus.ui
-#, fuzzy
 msgid "Active tool"
 msgstr "Tresna aktiboa"
 
-#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/win-menus.ui
-#: src/preferences.py
+#: src/ui/app-menus.ui src/ui/shortcuts.ui src/ui/win-menus.ui src/preferences.py
 msgid "Show tools names"
 msgstr "Erakutsi tresnen izenak"
 
@@ -597,17 +634,13 @@ msgstr "Estuagoa"
 
 #: src/ui/app-menus.ui
 msgid "Troubleshoot selection"
-msgstr "Hautapen arazoak konpontzen"
+msgstr "Hautaketa-arazoak konpontzen"
 
-#: src/ui/app-menus.ui
-#: src/optionsbars/transform/abstract-optionsbar-transform.ui
-#, fuzzy
+#: src/ui/app-menus.ui src/optionsbars/transform/abstract-optionsbar-transform.ui
 msgid "Cancel transformation"
-msgstr "Aplikatu eraldaketa"
+msgstr "Utzi eraldaketa"
 
-#: src/ui/app-menus.ui
-#: src/optionsbars/transform/abstract-optionsbar-transform.ui
-#, fuzzy
+#: src/ui/app-menus.ui src/optionsbars/transform/abstract-optionsbar-transform.ui
 msgid "Apply transformation"
 msgstr "Aplikatu eraldaketa"
 
@@ -643,13 +676,12 @@ msgid "Basic help"
 msgstr "Oinarrizko laguntza"
 
 #: src/ui/app-menus.ui src/ui/minimap.ui
-#, fuzzy
 msgid "Help about zooming"
-msgstr "Tresnen gaineko laguntza"
+msgstr "Zoomaren gaineko laguntza"
 
 #: src/ui/app-menus.ui
 msgid "Help about the full-screen mode"
-msgstr "Pantaila osoko moduaren gainek laguntza"
+msgstr "Pantaila osoko moduaren gaineko laguntza"
 
 #: src/ui/app-menus.ui
 msgid "Help about classic tools"
@@ -661,8 +693,7 @@ msgstr "Koloreen gaineko laguntza"
 
 #. Context: open the help page about transformation tools (crop,
 #. scale, rotate, filters, ...
-#: src/ui/app-menus.ui
-#: src/optionsbars/transform/abstract-optionsbar-transform.ui
+#: src/ui/app-menus.ui src/optionsbars/transform/abstract-optionsbar-transform.ui
 msgid "Help about transformation tools"
 msgstr "Eraldatzeko tresnen gaineko laguntza"
 
@@ -678,8 +709,8 @@ msgstr "Zer berri"
 msgid "About Drawing"
 msgstr "Drawing-i buruz"
 
-#: src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/toolbar.ui
-#: src/ui/toolbar-symbolic.ui src/window.py
+#: src/ui/headerbar.ui src/ui/headerbar-eos.ui src/ui/toolbar.ui src/ui/toolbar-symbolic.ui
+#: src/window.py
 msgid "Open"
 msgstr "Ireki"
 
@@ -701,16 +732,14 @@ msgstr "%100"
 
 #: src/ui/minimap.ui src/ui/shortcuts.ui
 msgid "Maximum zoom"
-msgstr "Gehienezko zooma"
+msgstr "Zoomik handiena"
 
-#: src/ui/new-image-dialog.ui src/ui/properties.ui
-#: src/optionsbars/transform/optionsbar-crop.ui
+#: src/ui/new-image-dialog.ui src/ui/properties.ui src/optionsbars/transform/optionsbar-crop.ui
 #: src/optionsbars/transform/optionsbar-scale.ui
 msgid "Width"
 msgstr "Zabalera"
 
-#: src/ui/new-image-dialog.ui src/ui/properties.ui
-#: src/optionsbars/transform/optionsbar-crop.ui
+#: src/ui/new-image-dialog.ui src/ui/properties.ui src/optionsbars/transform/optionsbar-crop.ui
 #: src/optionsbars/transform/optionsbar-scale.ui
 msgid "Height"
 msgstr "Altuera"
@@ -745,8 +774,8 @@ msgstr "zentimetro"
 msgid "inches"
 msgstr "hazbete"
 
-#: src/ui/selection-manager.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
+#: src/ui/selection-manager.ui src/optionsbars/selection/optionsbar-selection.ui
+#: src/tools/ui/selection.ui
 msgid "Close selection"
 msgstr "Itxi hautaketa"
 
@@ -770,10 +799,9 @@ msgstr "Biratu"
 #. This is the name of the tool changing rectangles into parallelograms.
 #. It's synonymous with tilt, slant, bend. If you need a reference to
 #. translate it, this is named after MS Paint's "Stretch/Skew" dialog.
-#: src/ui/selection-manager.ui src/preferences.py
-#: src/tools/transform_tools/tool_skew.py
+#: src/ui/selection-manager.ui src/preferences.py src/tools/transform_tools/tool_skew.py
 msgid "Skew"
-msgstr "Etzan"
+msgstr "Okertu"
 
 #: src/ui/selection-manager.ui src/tools/transform_tools/tool_filters.py
 msgid "Filters"
@@ -783,28 +811,26 @@ msgstr "Iragazkiak"
 msgid "More actions"
 msgstr "Ekintza gehiago"
 
-#: src/ui/selection-manager.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
-#, fuzzy
+#: src/ui/selection-manager.ui src/optionsbars/selection/optionsbar-selection.ui
+#: src/tools/ui/selection.ui
 msgid "Invert selection"
-msgstr "Alderantzizkaatu hautapena"
+msgstr "Alderantzizkatu hautaketa"
 
 #. Define the image as being the currently selected area
-#: src/ui/selection-manager.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
-#, fuzzy
+#: src/ui/selection-manager.ui src/optionsbars/selection/optionsbar-selection.ui
+#: src/tools/ui/selection.ui
 msgid "Define as current image"
 msgstr "Uneko irudi gisa definitu"
 
 #. Expand the canvas of the current image to make the current selection fit in it.
 #. Can be translated as "Expand to this size".
-#: src/ui/selection-manager.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
+#: src/ui/selection-manager.ui src/optionsbars/selection/optionsbar-selection.ui
+#: src/tools/ui/selection.ui
 msgid "Expand image to fit"
 msgstr "Zabaldu irudia doitzeko"
 
-#: src/ui/selection-manager.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
+#: src/ui/selection-manager.ui src/optionsbars/selection/optionsbar-selection.ui
+#: src/tools/ui/selection.ui
 msgid "Open As New Image"
 msgstr "Ireki irudi berri gisa"
 
@@ -821,7 +847,6 @@ msgid "Main menu"
 msgstr "Menu nagusia"
 
 #: src/ui/shortcuts.ui
-#, fuzzy
 msgid "Toggle the menu-bar"
 msgstr "Trukatu menu-barra"
 
@@ -843,10 +868,9 @@ msgstr "Gorde irudia honela…"
 
 #: src/ui/shortcuts.ui
 msgid "Close the active image"
-msgstr "Itxi uneko irudia"
+msgstr "Itxi irudia"
 
 #: src/ui/shortcuts.ui
-#, fuzzy
 msgid "Open the tool options menu"
 msgstr "Ireki tresnen aukeren menua"
 
@@ -856,7 +880,7 @@ msgstr "Atzera aurreko tresnara"
 
 #: src/ui/shortcuts.ui
 msgid "Apply a transformation"
-msgstr "Aplikatu eraldaketa"
+msgstr "Aplikatu eraldaketa bat"
 
 #: src/ui/shortcuts.ui
 msgid "Toggle the preview"
@@ -864,31 +888,31 @@ msgstr "Trukatu aurrebista"
 
 #: src/ui/shortcuts.ui src/tools/selection_tools/abstract_select.py
 msgid "Selection"
-msgstr "Hautapena"
+msgstr "Hautaketa"
 
 #. Label displayed in the keyboard shortcuts dialog
 #: src/ui/shortcuts.ui
 msgid "Delete the selection"
-msgstr "Ezabatu hautapena"
+msgstr "Ezabatu hautaketa"
 
 #. Label displayed in the keyboard shortcuts dialog
 #: src/ui/shortcuts.ui
 msgid "Import a file as the selection"
-msgstr "Inportatu fitxategia hautapen gisa"
+msgstr "Inportatu fitxategia hautaketa gisa"
 
 #. Label displayed in the keyboard shortcuts dialog
 #: src/ui/shortcuts.ui
 msgid "Edit the main color (left click)"
-msgstr "Editatu kolore nagusia (saguaren ezker klika)"
+msgstr "Editatu kolore nagusia (saguko ezker klika)"
 
 #. Label displayed in the keyboard shortcuts dialog
 #: src/ui/shortcuts.ui
 msgid "Edit the secondary color (right click)"
-msgstr "Editatu bigarren kolorea (saguaren eskuin klika)"
+msgstr "Editatu bigarren kolorea (saguko eskuin klika)"
 
 #: src/ui/shortcuts.ui
 msgid "History"
-msgstr "Historiala"
+msgstr "Historia"
 
 #. Context: this section of the shortcuts window is about moving
 #. the view to the left/right/top/bottom
@@ -901,7 +925,6 @@ msgid "Tabs"
 msgstr "Fitxak"
 
 #: src/ui/shortcuts.ui
-#, fuzzy
 msgid "Toggle fullscreen mode"
 msgstr "Pantaila osoko modura"
 
@@ -914,13 +937,20 @@ msgid "Touch gestures"
 msgstr "Ukipen keinuak"
 
 #: src/ui/window.ui src/deco_manager.py
-#, fuzzy
 msgid "Loading…"
 msgstr "Kargatzen…"
 
 #: src/ui/window.ui
 msgid "Exit fullscreen"
 msgstr "Irten pantaila osotik"
+
+#: src/ui/win-menus.ui
+msgid "What's new in Drawing"
+msgstr "Zer berri Drawing-en"
+
+#: src/ui/win-menus.ui
+msgid "Dismiss"
+msgstr "Baztertu"
 
 #: src/deco_manager.py
 #, python-format
@@ -956,7 +986,7 @@ msgstr "Gorde gabeko fitxategia"
 #: src/image.py
 #, python-format
 msgid "%s frames per second"
-msgstr "segunduko %s fotograma"
+msgstr "segundoko %s fotograma"
 
 #. Description of a command line option
 #: src/main.py
@@ -976,7 +1006,7 @@ msgstr "Ireki fitxa berria"
 #. Description of a command line option
 #: src/main.py
 msgid "Edit the clipboard content"
-msgstr "Editatu arbelaren edukia"
+msgstr "Editatu arbeleko edukia"
 
 #: src/main.py
 msgid "This version isn't stable!"
@@ -990,7 +1020,7 @@ msgstr "Errore edo ideien berri eman"
 #. per line), they will be displayed in the "about" dialog
 #: src/main.py
 msgid "translator-credits"
-msgstr "AlexanderGabilondo <alexgabi@disroot.org>, 2020"
+msgstr "AlexanderGabilondo <alexgabi@disroot.org>, 2024"
 
 #. To translators: this is credits for the icons, consider that "Art
 #. Libre" is proper name
@@ -1007,7 +1037,6 @@ msgid "Official webpage"
 msgstr "Webgune ofiziala"
 
 #: src/main.py
-#, fuzzy
 msgid "Error opening this file."
 msgstr "Errorea fitxategia irekitzean."
 
@@ -1024,8 +1053,8 @@ msgstr "Esan nahi duzu %s ?"
 msgid "%s%%"
 msgstr "%s%%"
 
-#: src/new_image_dialog.py src/saving_manager.py src/window.py
-#: src/utilities/utilities_paths.py src/tools/ui/tool-text.ui
+#: src/new_image_dialog.py src/saving_manager.py src/window.py src/utilities/utilities_paths.py
+#: src/tools/ui/tool-text.ui
 msgid "Cancel"
 msgstr "Utzi"
 
@@ -1049,14 +1078,13 @@ msgstr "Altuera lehenetsia"
 
 #. Context: this is the label that describes the initial color of an
 #. image (as set in the preferences or in the "new image with custom
-#. size" dialog). This is displayed in the context of editing or
-#. saving the image, but not when creating it.
-#: src/preferences.py src/saving_manager.py
-#: src/optionsbars/selection/optionsbar-selection.ui
-#: src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-skew.ui src/tools/ui/selection.ui
-#: src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
-#: src/tools/classic_tools/tool_eraser.py
+#. size" dialog). This is displayed in the context of editing or saving
+#. the image, but not when creating it.
+#: src/preferences.py src/saving_manager.py src/optionsbars/selection/optionsbar-selection.ui
+#: src/optionsbars/transform/optionsbar-crop.ui src/optionsbars/transform/optionsbar-skew.ui
+#: src/tools/ui/selection.ui src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
+#: src/tools/classic_tools/erasers/eraser_area.py
+#: src/tools/classic_tools/erasers/eraser_rubber.py
 msgid "Default color"
 msgstr "Kolore lehenetsia"
 
@@ -1071,11 +1099,9 @@ msgstr "JPEG eta BMP irudiek ezin dute gardentasuna kudeatu."
 
 #: src/preferences.py
 msgid ""
-"If you save your images in these formats, what do want to use to replace "
-"transparent pixels?"
+"If you save your images in these formats, what do want to use to replace transparent pixels?"
 msgstr ""
-"Irudia formatu horietako batean gordetzen baduzu, zer erabili nahi duzu "
-"pixel gardenen ordez?"
+"Irudia formatu horietako batean gordetzen baduzu, zer erabili nahi duzu pixel gardenen ordez?"
 
 #: src/preferences.py src/saving_manager.py src/utilities/utilities_colors.py
 msgid "White"
@@ -1130,13 +1156,13 @@ msgstr "Tresna gehigarriak"
 
 #: src/preferences.py
 msgid ""
-"These tools are not as reliable and useful as they should be, so they are "
-"not all enabled by default."
+"These tools are not as reliable and useful as they should be, so they are not all enabled by "
+"default."
 msgstr ""
-"Tresna hauek ez dira behar beste fidagarriak eta erabilgarriak, horregatik "
-"ez daude berez aktibatuta."
+"Tresna hauek ez dira behar beste fidagarriak eta erabilgarriak, horregatik ez daude berez "
+"aktibatuta."
 
-#. Context: this is the name of a tool, in the meaning "a rubber eraser"
+#. Context: this is the name of a tool
 #: src/preferences.py src/tools/classic_tools/tool_eraser.py
 msgid "Eraser"
 msgstr "Borragoma"
@@ -1145,7 +1171,7 @@ msgstr "Borragoma"
 #. highlight text, for example in screenshots
 #: src/preferences.py src/tools/classic_tools/tool_highlight.py
 msgid "Highlighter"
-msgstr "Nabarmenu"
+msgstr "Markatzailea"
 
 #: src/preferences.py src/tools/classic_tools/tool_brush.py
 #: src/tools/classic_tools/brushes/abstract_brush.py
@@ -1165,7 +1191,7 @@ msgstr "Puntuak"
 #. can be freely defined by the user.
 #: src/preferences.py src/tools/selection_tools/select_free.py
 msgid "Free selection"
-msgstr "Hautapen librea"
+msgstr "Hautaketa librea"
 
 #. Context: this is a tool to "magically" select an area depending on its
 #. color. For example clicking on a white pixel will select the
@@ -1183,7 +1209,7 @@ msgstr "Kolore-hautatzailea"
 #. Context: the name of a tool to fill an area of one color with an other
 #: src/preferences.py src/tools/classic_tools/tool_paint.py
 msgid "Paint"
-msgstr "Betegarria"
+msgstr "Margotu"
 
 #. Context: the color editor is an interface to pick any RGBA color, and
 #. it can be used instead of the default simple RGB palette
@@ -1193,7 +1219,7 @@ msgstr "Erabili kolore editorea lehenespenez"
 
 #: src/preferences.py
 msgid "You can use a simple color palette, or use a full RGBA color editor."
-msgstr "Kolore paleta sinple bat erabil dezakezu edo RGBA kolore editore osoa."
+msgstr "Kolore paleta sinple bat erabil dezakezu edo RGBA kolore editore osoa erabili."
 
 #. Context: title of a section of the preferences
 #: src/preferences.py
@@ -1214,7 +1240,6 @@ msgid "Background color"
 msgstr "Atzeko planoaren kolorea"
 
 #: src/preferences.py
-#, fuzzy
 msgid "Prefer dark theme variant"
 msgstr "Nahiago gai iluneko aldaera"
 
@@ -1301,11 +1326,23 @@ msgstr "Kolore-eredua"
 msgid "Invalid format"
 msgstr "Formatu baliogabea"
 
+#. an actual error occurred!
+#. Context: an error message
+#: src/saving_manager.py
+msgid "Failed to replace transparency"
+msgstr "Ezin izan da ordezkatu gardentasuna"
+
 #. Context: an error message
 #: src/saving_manager.py
 #, python-format
 msgid "Failed to save %s"
 msgstr "Errorea %s gordetzean"
+
+#. Context: an error message
+#: src/saving_manager.py
+#, python-format
+msgid "Failed to reload %s"
+msgstr "Errorea tresna birkargatzean: %s"
 
 #. Context: Untitled(.png) is the default name of a newly saved file
 #: src/saving_manager.py
@@ -1328,19 +1365,18 @@ msgid "There are unsaved modifications to %s."
 msgstr "%s fitxategian gorde gabeko aldaketak daude."
 
 #: src/saving_manager.py
-#, fuzzy
 msgid ""
-"A part of the image is selected: the pixels beneath the selection will be "
-"saved with a color you might not expect!"
+"A part of the image is selected: the pixels beneath the selection will be saved with a color "
+"you might not expect!"
 msgstr ""
-"Irudiaren zati bat hautatuta dago eta hautapenaren azpian dauden pixelak "
-"espero ez duzun kolore batekin gordeko dira!"
+"Irudiaren zati bat hautatuta dago eta hautapenaren azpian dauden pixelak espero ez duzun "
+"kolore batekin gordeko dira!"
 
 #. Context: the user tries to save the image while previewing an
 #. unapplied "transform" operation (scaling, cropping, whatever)
 #: src/saving_manager.py
 msgid "Modifications from the current tool haven't been applied."
-msgstr "Uneko tresnaren aldaketak ez dira aplikatu"
+msgstr "Uneko tresnaren aldaketak ez dira aplikatu."
 
 #. To translators: this string should be quite short
 #: src/saving_manager.py
@@ -1349,7 +1385,6 @@ msgstr "Aplikatu eta gorde"
 
 #. To translators: this string should be quite short
 #: src/saving_manager.py
-#, fuzzy
 msgid "Deselect & save"
 msgstr "Desautatu eta gorde"
 
@@ -1358,7 +1393,6 @@ msgid "Save anyway"
 msgstr "Gorde edonola"
 
 #: src/saving_manager.py
-#, fuzzy
 msgid "Do you want to save anyway?"
 msgstr "Gorde nahi duzu edonola?"
 
@@ -1382,12 +1416,11 @@ msgstr "Gardentasunaren ordez hau jarri:"
 #. Context: an error message
 #: src/selection_manager.py
 msgid "The selection pixbuf is empty."
-msgstr "Pixbuf hautaketa hutsik dago"
+msgstr "Pixbuf hautaketa hutsik dago."
 
 #: src/selection_manager.py
-#, fuzzy
 msgid "The selection path is empty."
-msgstr "Hautaketaren bidea hutsik dago"
+msgstr "Hautaketaren bidea hutsik dago."
 
 #. Context: an error message
 #: src/tools_initializer.py
@@ -1398,38 +1431,6 @@ msgstr "Errorea tresna kargatzean: %s"
 #: src/window.py
 msgid "Error starting the application, please report this bug."
 msgstr "Errorea aplikazioa abiaraztean, mesedez eman errorearen berri."
-
-#: src/window.py
-#, fuzzy
-msgid ""
-"It's the first time you use Drawing, would you like to read the help manual?"
-msgstr ""
-"Drawing %s erabiltzen duzun lehenengo aldia da, nahi duzu jakin zer dagoen "
-"berri?"
-
-#. Context: %s is the version number of the app
-#: src/window.py
-#, python-format
-msgid ""
-"It's the first time you use Drawing %s, would you like to read what's new?"
-msgstr ""
-"Drawing %s erabiltzen duzun lehenengo aldia da, nahi duzu jakin zer dagoen "
-"berri?"
-
-#: src/window.py
-msgid ""
-"These news will always be available in the help manual: click the 'Help' "
-"menu item whenever you want!"
-msgstr "Informazio hau beti egongo da eskuragarri laguntza-eskuliburuan: sakatu 'Laguntza'"
-"menu nahi duzunean!"
-
-#: src/window.py
-msgid "No"
-msgstr "Ez"
-
-#: src/window.py
-msgid "Yes"
-msgstr "Bai"
 
 #: src/window.py
 msgid "The clipboard doesn't contain any image."
@@ -1444,12 +1445,10 @@ msgstr "%s fitxategia dagoeneko irekita dago"
 #. Context: the user would click here to confirm they want to open the
 #. same file twice
 #: src/window.py
-#, fuzzy
 msgid "Open again"
 msgstr "Ireki berriro"
 
 #: src/window.py
-#, fuzzy
 msgid "Switch to this image"
 msgstr "Aldatu irudi honetara"
 
@@ -1458,21 +1457,18 @@ msgid "Modifications will take effect in the next new window."
 msgstr "Aldaketok hurrengo leiho berrian gauzatuko dira."
 
 #: src/window.py
-#, fuzzy
 msgid "Middle-click or press F8 to show/hide controls."
-msgstr "Erdiko klika edo sakatu F8 kontrolak ikusteko/ezkutatzeko"
+msgstr "Sakatu saguko erdiko klik edo teklatuko F8 kontrolak ikusteko/ezkutatzeko."
 
 #: src/window.py
 msgid "Press F11 to exit fullscreen."
-msgstr "Sakatu F11 pantaila osotik irteteko"
+msgstr "Sakatu F11 pantaila osotik irteteko."
 
 #: src/window.py
-#, fuzzy, python-format
-msgid ""
-"Error loading the bottom pane for the tool '%s', please report this bug."
+#, python-format
+msgid "Error loading the bottom pane for the tool '%s', please report this bug."
 msgstr ""
-"Errore bat gertatu da %s tresnaren beheko panela kargatzen, mesedez eman "
-"errorearen berri."
+"Errore bat gertatu da %s tresnaren beheko panela kargatzen, mesedez eman errorearen berri."
 
 #: src/window.py
 #, python-format
@@ -1507,7 +1503,6 @@ msgid "What do you want to do with %s?"
 msgstr "Zer egin nahi duzu %s-rekin?"
 
 #: src/window.py
-#, fuzzy
 msgid "Image copied to clipboard"
 msgstr "Irudia arbelean kopiatu da"
 
@@ -1605,12 +1600,12 @@ msgstr "JPEG irudiak"
 
 #: src/utilities/utilities_files.py
 msgid "BMP images"
-msgstr "IBMP irudiak"
+msgstr "BMP irudiak"
 
 #: src/utilities/utilities_files.py
-#, fuzzy, python-format
+#, python-format
 msgid "%s isn't an image."
-msgstr "%s ez da irudi bat"
+msgstr "%s ez da irudi bat."
 
 #: src/utilities/utilities_files.py
 msgid "Sorry, WEBP images can't be loaded by this app."
@@ -1652,21 +1647,19 @@ msgstr "graduak"
 #. Context: this is equivalent to "Highlight: Light text on dark background"
 #. but it has to be FAR SHORTER so it fits in the color chooser
 #: src/optionsbars/classic/optionsbar_color_popover.py
-#, fuzzy
 msgid "Highlight (dark)"
-msgstr "Nabarmentzailea"
+msgstr "Nabarmendu (iluna)"
 
-#: src/optionsbars/classic/optionsbar_color_popover.py
-#: src/tools/ui/tool-shape.ui
+#: src/optionsbars/classic/optionsbar_color_popover.py src/tools/ui/tool-shape.ui
 msgid "Main color"
 msgstr "Kolore nagusia"
 
 #: src/optionsbars/classic/optionsbar_color_popover.py
 #: src/optionsbars/selection/optionsbar-selection.ui
-#: src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-skew.ui src/tools/ui/selection.ui
-#: src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
-#: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_eraser.py
+#: src/optionsbars/transform/optionsbar-crop.ui src/optionsbars/transform/optionsbar-skew.ui
+#: src/tools/ui/selection.ui src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
+#: src/tools/ui/tool-shape.ui src/tools/classic_tools/erasers/eraser_area.py
+#: src/tools/classic_tools/erasers/eraser_rubber.py
 msgid "Secondary color"
 msgstr "Bigarren kolorea"
 
@@ -1677,11 +1670,6 @@ msgstr "Tresnaren tamaina"
 #: src/optionsbars/classic/optionsbar-classic.ui src/tools/abstract_tool.py
 msgid "No options"
 msgstr "Aukerarik gabe"
-
-#: src/optionsbars/classic/optionsbar-classic.ui
-#: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/tool-text.ui
-msgid "Preview"
-msgstr "Aurrebista"
 
 #: src/optionsbars/classic/optionsbar-color-popover.ui
 msgid "How the color will be applied to the existing pixels"
@@ -1705,13 +1693,13 @@ msgid "Replace with…"
 msgstr "Ordeztu honekin…"
 
 #: src/optionsbars/selection/optionsbar-selection.ui
-#: src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-skew.ui src/tools/ui/selection.ui
-#: src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
-#: src/tools/classic_tools/tool_eraser.py
+#: src/optionsbars/transform/optionsbar-crop.ui src/optionsbars/transform/optionsbar-skew.ui
+#: src/tools/ui/selection.ui src/tools/ui/tool-crop.ui src/tools/ui/tool-eraser.ui
+#: src/tools/classic_tools/erasers/eraser_area.py
+#: src/tools/classic_tools/erasers/eraser_rubber.py
 #: src/tools/transform_tools/filters/filter_transparency.py
 msgid "Transparency"
-msgstr "Gardentasuna"
+msgstr "Gardena"
 
 #: src/optionsbars/selection/optionsbar-selection.ui src/tools/ui/selection.ui
 msgid "Extract from this color"
@@ -1721,19 +1709,18 @@ msgstr "Atera kolore horretatik"
 msgid "More options"
 msgstr "Aukera gehiago"
 
-#: src/optionsbars/transform/optionsbar-crop.ui
-#: src/optionsbars/transform/optionsbar-skew.ui src/tools/ui/tool-crop.ui
+#: src/optionsbars/transform/optionsbar-crop.ui src/optionsbars/transform/optionsbar-skew.ui
+#: src/tools/ui/tool-crop.ui
 msgid "Expand with…"
 msgstr "Zabaldu honekin…"
 
-#: src/optionsbars/transform/optionsbar-filters.ui
-#: src/tools/transform_tools/tool_filters.py
+#: src/optionsbars/transform/optionsbar-filters.ui src/tools/transform_tools/tool_filters.py
 msgid "Select a filter…"
 msgstr "Aukeratu iragazkia…"
 
 #: src/optionsbars/transform/optionsbar-rotate.ui
 msgid "Angle (degrees)"
-msgstr "Angelua (gradu)"
+msgstr "Angelua (graduak)"
 
 #: src/optionsbars/transform/optionsbar-rotate.ui
 msgid "Angle"
@@ -1784,12 +1771,10 @@ msgid "Never"
 msgstr "Inoiz ez"
 
 #: src/optionsbars/transform/optionsbar-scale.ui src/tools/ui/tool-scale.ui
-#, fuzzy
 msgid "Pixels"
-msgstr "píxel"
+msgstr "Pixelak"
 
 #: src/optionsbars/transform/optionsbar-scale.ui src/tools/ui/tool-scale.ui
-#, fuzzy
 msgid "Percentage"
 msgstr "Ehunekoak"
 
@@ -1805,64 +1790,50 @@ msgstr "Itxuraldaketa bertikala"
 #: src/tools/abstract_tool.py
 #, python-brace-format
 msgid "Can't start operation: wrong tool id (expected {0}, got {1})"
-msgstr ""
-"Ezin izan da eragiketa hasi: ID trena okerra (espero zen {0}, {1} lortu da)"
+msgstr "Ezin izan da eragiketa hasi: ID trena okerra (espero zen {0}, {1} lortu da)"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Line shape"
 msgstr "Marraren forma"
 
 #. Context: this is the name of a line shape
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui src/tools/classic_tools/tool_pencil.py
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
+#: src/tools/classic_tools/tool_pencil.py
 msgid "Round"
 msgstr "Mutur borobilduak"
 
 #. Context: this is the name of a line shape
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui src/tools/ui/tool-points.ui
-#: src/tools/classic_tools/tool_pencil.py
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
+#: src/tools/ui/tool-points.ui src/tools/classic_tools/tool_pencil.py
 #: src/tools/classic_tools/tool_points.py
 msgid "Square"
 msgstr "Mutur karratuak"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Outline"
 msgstr "Ertza"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
-#, fuzzy
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "No dashes"
 msgstr "Marratxorik ez"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
-#, fuzzy
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Simple dashes"
 msgstr "Marratxo sinpleak"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
-#, fuzzy
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Long dashes"
 msgstr "Marratxo luzeak"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
-#, fuzzy
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Short dashes"
 msgstr "Marratxo laburrak"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui
 msgid "Alternated dashes"
 msgstr "Txandakatutako marratxoak"
 
 #: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#, fuzzy
 msgid "No arrow"
 msgstr "Gezirik ez"
 
@@ -1871,19 +1842,16 @@ msgid "Simple arrow"
 msgstr "Gezi sinplea"
 
 #: src/tools/ui/tool-arc.ui src/tools/ui/tool-line.ui
-#, fuzzy
 msgid "Double arrow"
 msgstr "Puntukako gezia"
 
-#: src/tools/ui/tool-arc.ui src/tools/ui/tool-brush.ui
-#: src/tools/ui/tool-highlight.ui src/tools/ui/tool-line.ui
-#: src/tools/ui/tool-pencil.ui src/tools/ui/tool-points.ui
+#: src/tools/ui/tool-arc.ui src/tools/ui/tool-brush.ui src/tools/ui/tool-highlight.ui
+#: src/tools/ui/tool-line.ui src/tools/ui/tool-pencil.ui src/tools/ui/tool-points.ui
 #: src/tools/ui/tool-shape.ui src/tools/ui/tool-text.ui
 msgid "Antialiasing"
 msgstr "Antialiasing-a"
 
 #: src/tools/ui/tool-brush.ui src/tools/classic_tools/brushes/brush_simple.py
-#, fuzzy
 msgid "Simple brush"
 msgstr "Pintzel sinplea"
 
@@ -1892,7 +1860,6 @@ msgid "Airbrush"
 msgstr "Aerografoa"
 
 #: src/tools/ui/tool-brush.ui src/tools/classic_tools/brushes/brush_hairy.py
-#, fuzzy
 msgid "Hairy brush"
 msgstr "Pintzel iletsua"
 
@@ -1905,7 +1872,6 @@ msgid "Right-handed nib"
 msgstr "Eskuineko luma"
 
 #: src/tools/ui/tool-brush.ui src/tools/classic_tools/brushes/brush_nib.py
-#, fuzzy
 msgid "Vertical nib"
 msgstr "Luma bertikala"
 
@@ -1915,36 +1881,38 @@ msgstr "Ezkerreko luma"
 
 #. brush_direction == 'horizontal':
 #: src/tools/ui/tool-brush.ui src/tools/classic_tools/brushes/brush_nib.py
-#, fuzzy
 msgid "Horizontal nib"
 msgstr "Luma horizontala"
 
-#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/tool_eraser.py
-#: src/tools/classic_tools/tool_pencil.py
-msgid "Pencil"
-msgstr "Arkatza"
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_rubber.py
+msgid "Rubber eraser"
+msgstr "Borragoma"
 
-#: src/tools/ui/tool-eraser.ui src/tools/ui/tool-shape.ui
-#: src/tools/classic_tools/tool_eraser.py src/tools/classic_tools/tool_shape.py
-msgid "Rectangle"
-msgstr "Laukizuzena"
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_area.py
+msgid "Rectangle area"
+msgstr "Laukizuzenaren area"
 
-#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/tool_eraser.py
+#. Context: this feature erases the color where the user clicked.
+#. For example to cut out an object from its solid background.
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_color.py
+msgid "Remove color"
+msgstr "Kendu kolorea"
+
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_area.py
 msgid "Blur"
 msgstr "Lausotu"
 
-#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/tool_eraser.py
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_area.py
 msgid "Shuffle pixels"
 msgstr "Ausazko píxelak"
 
-#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/tool_eraser.py
+#: src/tools/ui/tool-eraser.ui src/tools/classic_tools/erasers/eraser_area.py
 msgid "Shuffle and blur"
 msgstr "Ausazkoak eta lausotu"
 
 #. Context: a filter to censor the image with some little tiles
 #: src/tools/ui/tool-eraser.ui src/tools/ui/tool-filters.ui
-#: src/tools/classic_tools/tool_eraser.py
-#: src/tools/transform_tools/tool_filters.py
+#: src/tools/classic_tools/erasers/eraser_area.py src/tools/transform_tools/tool_filters.py
 msgid "Mosaic"
 msgstr "Mosaikoa"
 
@@ -1995,23 +1963,20 @@ msgid "No direction"
 msgstr "Norabiderik gabe"
 
 #: src/tools/ui/tool-filters.ui
-#, fuzzy
 msgid "Blur horizontally"
-msgstr "Irauli horizontalki"
+msgstr "Lausotu horizontalean"
 
 #: src/tools/ui/tool-filters.ui
-#, fuzzy
 msgid "Blur vertically"
-msgstr "Irauli bertikalki"
+msgstr "Lausotu bertikalean"
 
 #: src/tools/ui/tool-filters.ui src/tools/transform_tools/tool_filters.py
 msgid "Invert colors"
 msgstr "Trukatu koloreak"
 
 #: src/tools/ui/tool-highlight.ui
-#, fuzzy
 msgid "Straighten the line"
-msgstr "Hautapena eskalatzen"
+msgstr "Zuzendu lerroa"
 
 #: src/tools/ui/tool-line.ui
 msgid "Color gradient"
@@ -2045,25 +2010,15 @@ msgstr "Ezabatu eta ordeztu"
 #. paints over the entire image, instead of following the shapes
 #. already drawn.
 #: src/tools/ui/tool-paint.ui
-#, fuzzy
 msgid "Entire image"
 msgstr "Irudi osoa"
-
-#. Context: this is one of the possible painting algorithms. It
-#. doesn't really paint, instead it erases the color the user
-#. clicked. For example to cut out an object from its white
-#. background.
-#: src/tools/ui/tool-paint.ui
-#, fuzzy
-msgid "Remove color"
-msgstr "Kendu kolorea"
 
 #: src/tools/ui/tool-points.ui
 msgid "Dots type"
 msgstr "Puntukakoa"
 
-#: src/tools/ui/tool-points.ui src/tools/ui/tool-shape.ui
-#: src/tools/classic_tools/tool_points.py src/tools/classic_tools/tool_shape.py
+#: src/tools/ui/tool-points.ui src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_points.py
+#: src/tools/classic_tools/tool_shape.py
 msgid "Circle"
 msgstr "Zirkulua"
 
@@ -2101,7 +2056,7 @@ msgstr "Ertz solidoa"
 
 #: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_shape.py
 msgid "Dashed outline"
-msgstr "Ertz etena"
+msgstr "Puntukako ertza"
 
 #: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_shape.py
 msgid "No outline"
@@ -2128,8 +2083,12 @@ msgid "Radial gradient"
 msgstr "Gradiente erradiala"
 
 #: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_shape.py
+msgid "Rectangle"
+msgstr "Laukizuzena"
+
+#: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_shape.py
 msgid "Rounded rectangle"
-msgstr "Laukizuzen borobildua"
+msgstr "Mutur borobileko laukizuzena"
 
 #: src/tools/ui/tool-shape.ui src/tools/classic_tools/tool_shape.py
 msgid "Oval"
@@ -2184,20 +2143,18 @@ msgstr "Itzala"
 
 #. Context: a type of background behind the inserted text
 #: src/tools/ui/tool-text.ui src/tools/classic_tools/tool_text.py
-#, fuzzy
 msgid "Thin outline"
-msgstr "Ertzik gabe"
+msgstr "Eskema fina"
 
 #. Context: a type of background behind the inserted text
 #: src/tools/ui/tool-text.ui src/tools/classic_tools/tool_text.py
-#, fuzzy
 msgid "Thick outline"
-msgstr "Ertzik gabe"
+msgstr "Eskema lodia"
 
 #. Context: a type of background behind the inserted text
 #: src/tools/ui/tool-text.ui src/tools/classic_tools/tool_text.py
 msgid "Rectangle background"
-msgstr "Betegarri laukizuzena"
+msgstr "Laukizuzenaren atzeko planoa"
 
 #: src/tools/classic_tools/tool_arc.py
 msgid "Curve"
@@ -2222,7 +2179,7 @@ msgstr "Gezia"
 #: src/tools/classic_tools/tool_arc.py src/tools/classic_tools/tool_line.py
 #: src/tools/classic_tools/tool_pencil.py
 msgid "Dashed"
-msgstr "Etena"
+msgstr "Puntukatua"
 
 #: src/tools/classic_tools/tool_arc.py src/tools/classic_tools/tool_line.py
 #: src/tools/classic_tools/tool_pencil.py
@@ -2230,22 +2187,20 @@ msgid "Press <Alt> to toggle the 'outline' option"
 msgstr "Sakatu <Alt> 'eskema' aukera aldatzeko"
 
 #: src/tools/classic_tools/tool_brush.py
-#, fuzzy
 msgid "Brush options"
 msgstr "Pintzelaren aukerak"
-
-#: src/tools/classic_tools/tool_eraser.py
-msgid "Press <Shift> to erase a rectangle area instead"
-msgstr "Sakatu <Maius> eremu laukizuzen bat ezabatzeko"
 
 #: src/tools/classic_tools/tool_eraser.py
 msgid "Press <Shift> to erase a path instead"
 msgstr "Sakatu <Maius> eremu laukizuzen bat ezabatzeko"
 
 #: src/tools/classic_tools/tool_eraser.py
-#, fuzzy
+msgid "Press <Shift> to erase a rectangle area instead"
+msgstr "Sakatu <Maius> eremu laukizuzen bat ezabatzeko"
+
+#: src/tools/classic_tools/tool_eraser.py
 msgid "Eraser options"
-msgstr "Aukera gehiago"
+msgstr "Borragomaren aukerak"
 
 #: src/tools/classic_tools/tool_highlight.py
 msgid "Press <Shift> to temporarily highlight on dark background instead"
@@ -2253,12 +2208,11 @@ msgstr "Sakatu <Maius> atzeko plano ilunean aldi baterako nabarmentzeko"
 
 #: src/tools/classic_tools/tool_highlight.py
 msgid "Press <Shift> to temporarily highlight on light background instead"
-msgstr "Sakatu <Maius> atzeko plano ilunean aldi baterako nabarmentzeko"
+msgstr "Sakatu <Maius> atzeko plano argian aldi baterako nabarmentzeko"
 
 #: src/tools/classic_tools/tool_highlight.py
-#, fuzzy
 msgid "Highlighter options"
-msgstr "Nabarmentzailearen aukerak"
+msgstr "Nabarmentzeko aukerak"
 
 #: src/tools/classic_tools/tool_line.py
 msgid "Line"
@@ -2266,13 +2220,13 @@ msgstr "Marra"
 
 #: src/tools/classic_tools/tool_line.py src/tools/classic_tools/tool_shape.py
 #: src/tools/selection_tools/select_rect.py
-#, fuzzy, python-format
+#, python-format
 msgid "Width: %spx"
 msgstr "Zabalera: %spx"
 
 #: src/tools/classic_tools/tool_line.py src/tools/classic_tools/tool_shape.py
 #: src/tools/selection_tools/select_rect.py
-#, fuzzy, python-format
+#, python-format
 msgid "Height: %spx"
 msgstr "Altuera: %spx"
 
@@ -2295,33 +2249,33 @@ msgstr "Sakatu <Maius> lerroaren norabidea blokeatzeko"
 
 #: src/tools/classic_tools/tool_paint.py
 msgid "Painting options"
-msgstr "Margoaren aukerak"
+msgstr "Margo aukerak"
 
 #: src/tools/classic_tools/tool_paint.py
 msgid "Click on an area to replace its color by transparency"
 msgstr "Klikatu area batean kolorea kendu eta gardena uzteko"
 
 #: src/tools/classic_tools/tool_paint.py
-#, fuzzy
 msgid "Click on the canvas to entirely paint it"
-msgstr "Klikatu formaren lehenengo puntuan bera ixteko."
+msgstr "Egin klik oihalean guztiz margotzeko"
 
-#: src/tools/classic_tools/tool_paint.py
-#: src/tools/selection_tools/select_color.py
+#: src/tools/classic_tools/tool_paint.py src/tools/selection_tools/select_color.py
 msgid "May not work for complex shapes"
 msgstr "Baliteke forma konplexuetan ez funtzionatzea"
 
-#: src/tools/classic_tools/tool_paint.py
-#: src/tools/selection_tools/select_color.py
+#: src/tools/classic_tools/tool_paint.py src/tools/selection_tools/select_color.py
 msgid "It will not work well if the area's edges are blurry"
 msgstr "Ez du ondo funtzionatuko eremuaren ertzak lausoak badira"
+
+#: src/tools/classic_tools/tool_pencil.py
+msgid "Pencil"
+msgstr "Arkatza"
 
 #: src/tools/classic_tools/tool_pencil.py
 msgid "Pencil options"
 msgstr "Arkatzaren aukerak"
 
 #: src/tools/classic_tools/tool_points.py
-#, fuzzy
 msgid "Points options"
 msgstr "Puntuen aukerak"
 
@@ -2329,6 +2283,16 @@ msgstr "Puntuen aukerak"
 #, python-format
 msgid "Next number: %s"
 msgstr "Hurrengo zenbakia: %s"
+
+#. Context: fill a shape with the color of the left click
+#: src/tools/classic_tools/tool_shape.py
+msgid "Filled with main color"
+msgstr "Kolore nagusiaz betea"
+
+#. Context: fill a shape with the color of the right click
+#: src/tools/classic_tools/tool_shape.py
+msgid "Filled with secondary color"
+msgstr "Bigarren kolorez betea"
 
 #: src/tools/classic_tools/tool_shape.py
 msgid "Shape"
@@ -2343,20 +2307,7 @@ msgstr "Erradioa: %spx"
 msgid "Shape options"
 msgstr "Formaren aukerak"
 
-#. Context: fill a shape with the color of the left click
-#: src/tools/classic_tools/tool_shape.py
-#, fuzzy
-msgid "Filled with main color"
-msgstr "Kolore nagusiaz betea"
-
-#. Context: fill a shape with the color of the right click
-#: src/tools/classic_tools/tool_shape.py
-#, fuzzy
-msgid "Filled with secondary color"
-msgstr "Bigarren kolorez betea"
-
-#: src/tools/classic_tools/tool_shape.py
-#: src/tools/selection_tools/select_free.py
+#: src/tools/classic_tools/tool_shape.py src/tools/selection_tools/select_free.py
 msgid "Click on the shape's first point to close it."
 msgstr "Klikatu formaren lehenengo puntuan bera ixteko."
 
@@ -2372,34 +2323,38 @@ msgstr "Testua"
 msgid "Text options"
 msgstr "Letra motaren aukerak"
 
+#: src/tools/classic_tools/tool_text.py
+msgid "Grab the rectangle to adjust the text position"
+msgstr "Hartu laukizuzena testuaren posizioa doitzeko"
+
+#: src/tools/classic_tools/tool_text.py
+msgid "Click outside the rectangle to apply"
+msgstr "Egin klik laukizuzenetik kanpo aplikatzeko"
+
 #: src/tools/classic_tools/brushes/brush_airbrush.py
-#, fuzzy
 msgid "Density depends on the stylus pressure"
-msgstr "Zabalera lumaren presioaren araberakoa"
+msgstr "Zabalera lumaren presioaren araberakoa da"
 
 #: src/tools/classic_tools/brushes/brush_airbrush.py
-#, fuzzy
 msgid "Density depends on the mouse speed"
-msgstr "Dentsitatea saguaren abiaduraren araberakoa"
+msgstr "Dentsitatea saguaren abiaduraren araberakoa da"
 
-#: src/tools/classic_tools/brushes/brush_hairy.py
-#: src/tools/classic_tools/brushes/brush_nib.py
+#: src/tools/classic_tools/brushes/brush_hairy.py src/tools/classic_tools/brushes/brush_nib.py
 #: src/tools/classic_tools/brushes/brush_simple.py
 msgid "Width depends on the stylus pressure"
-msgstr "Zabalera lumaren presioaren araberakoa"
+msgstr "Zabalera lumaren presioaren araberakoa da"
 
 #: src/tools/classic_tools/brushes/brush_nib.py
-#, fuzzy
 msgid "Width depends on the line orientation"
-msgstr "Zabalera saguaren abiaduraren araberakoa"
+msgstr "Zabalera lerroaren orientazioaren araberakoa da"
 
 #: src/tools/classic_tools/brushes/brush_simple.py
 msgid "Width depends on the mouse speed"
-msgstr "Zabalera saguaren abiaduraren araberakoa"
+msgstr "Zabalera saguaren abiaduraren araberakoa da"
 
 #: src/tools/selection_tools/abstract_select.py
 msgid "Drag the selection or right-click on the canvas"
-msgstr "Arrastatu hautapena edo oihalean eskuin klik egin"
+msgstr "Arrastatu hautaketa edo oihalean eskuin klik egin"
 
 #: src/tools/selection_tools/abstract_select.py
 msgid "Select an area or right-click on the canvas"
@@ -2416,9 +2371,8 @@ msgstr "Errorea: datu baliogabeak"
 #. The options of the "crop" tool are all about how to expand the canvas,
 #. hence this label.
 #: src/tools/transform_tools/tool_crop.py
-#, fuzzy
 msgid "Expanding options"
-msgstr "Margoaren aukerak"
+msgstr "Zabaltzeko aukerak"
 
 #: src/tools/transform_tools/tool_crop.py
 msgid "The sides you'll crop are hinted by the mouse pointer"
@@ -2426,29 +2380,22 @@ msgstr "Moztuko dituzun aldeak saguaren erakuslearen bidez adierazten dira"
 
 #: src/tools/transform_tools/tool_crop.py
 msgid "Cropping the selection"
-msgstr "Hautapena mozten"
+msgstr "Hautaketa mozten"
 
 #: src/tools/transform_tools/tool_crop.py
-#, fuzzy
 msgid "Cropping or expanding the canvas"
 msgstr "Oihala mozten edo zabaltzen"
 
-#: src/tools/transform_tools/tool_crop.py
-#: src/tools/transform_tools/tool_rotate.py
-#: src/tools/transform_tools/tool_scale.py
-#: src/tools/transform_tools/tool_skew.py
+#: src/tools/transform_tools/tool_crop.py src/tools/transform_tools/tool_rotate.py
+#: src/tools/transform_tools/tool_scale.py src/tools/transform_tools/tool_skew.py
 msgid "Don't forget to confirm the operation!"
 msgstr "Ez ahaztu eragiketa baieztatzea!"
 
-#: src/tools/transform_tools/tool_crop.py
-#: src/tools/transform_tools/tool_skew.py
-msgid ""
-"Press <Alt>, <Shift>, or both, to quickly change the 'expand with' option"
-msgstr ""
-"Sakatu <Alt>, <Maius> edo biak, 'zabaldu honekin' aukera azkar aldatzeko"
+#: src/tools/transform_tools/tool_crop.py src/tools/transform_tools/tool_skew.py
+msgid "Press <Alt>, <Shift>, or both, to quickly change the 'expand with' option"
+msgstr "Sakatu <Alt>, <Maius> edo biak, 'zabaldu honekin' aukera azkar aldatzeko"
 
 #: src/tools/transform_tools/tool_filters.py
-#, fuzzy
 msgid "Active filter"
 msgstr "Iragazki aktiboa"
 
@@ -2462,26 +2409,24 @@ msgid "Emboss"
 msgstr "Bozeldu"
 
 #: src/tools/transform_tools/tool_rotate.py
-#, fuzzy
 msgid "Rotating options"
-msgstr "Betegarriaren aukerak"
+msgstr "Biraketaren aukerak"
 
 #: src/tools/transform_tools/tool_rotate.py
 msgid "Rotating the selection"
-msgstr "Hautapena biratzen"
+msgstr "Hautaketa biratzen"
 
 #: src/tools/transform_tools/tool_rotate.py
 msgid "Rotating the canvas"
 msgstr "Oihala biratzen"
 
 #: src/tools/transform_tools/tool_scale.py
-#, fuzzy
 msgid "Scaling options"
 msgstr "Eskalaren aukerak"
 
 #: src/tools/transform_tools/tool_scale.py
 msgid "Scaling the selection"
-msgstr "Hautapena eskalatzen"
+msgstr "Hautaketa eskalatzen"
 
 #: src/tools/transform_tools/tool_scale.py
 msgid "Scaling the canvas"
@@ -2492,21 +2437,18 @@ msgid "Press <Shift> to quickly toggle the 'lock proportions' option"
 msgstr "Sakatu <Maius> 'blokeatu proportzioak' aukera azkar aldatzeko"
 
 #: src/tools/transform_tools/tool_skew.py
-#, fuzzy
 msgid "Skewing options"
-msgstr "Okertzeko aukerak"
+msgstr "Okertze aukerak"
 
 #: src/tools/transform_tools/tool_skew.py
 msgid "The directions of the deformation are hinted by the mouse pointer"
 msgstr "Deformazioaren noranzkoak saguaren erakusleak iradokitzen ditu"
 
 #: src/tools/transform_tools/tool_skew.py
-#, fuzzy
 msgid "Skewing the selection"
-msgstr "Hautapena okertzen"
+msgstr "Hautapena okertz"
 
 #: src/tools/transform_tools/tool_skew.py
-#, fuzzy
 msgid "Skewing the canvas"
 msgstr "Oihala okertzen"
 
@@ -2517,9 +2459,6 @@ msgstr "Lausotze erradioa"
 #: src/tools/transform_tools/filters/filter_saturation.py
 msgid "Saturation"
 msgstr "Saturazioa"
-
-#~ msgid "Later"
-#~ msgstr "Geroago"
 
 #~ msgid "Horizontal"
 #~ msgstr "Horizontala"
