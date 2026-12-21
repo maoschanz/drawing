@@ -29,6 +29,11 @@
             <attribute name="label" translatable="yes">New Image From Clipboard</attribute>
             <attribute name="action">win.new_tab_clipboard</attribute>
           </item>
+          <item>
+            <attribute name="label" translatable="yes">Generate Image…</attribute>
+            <attribute name="action">win.generate-image</attribute>
+            <attribute name="hidden-when">action-missing</attribute>
+          </item>
         </section>
         <section>
           <item>

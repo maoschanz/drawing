@@ -541,6 +541,8 @@ class DrWindow(Gtk.ApplicationWindow):
 		                    self.build_image_from_selection, ['<Ctrl><Shift>t'])
 		self.add_action_simple('new_tab_clipboard', \
 		                    self.build_image_from_clipboard, ['<Ctrl><Shift>v'])
+		if os.environ.get('DRAWING_IMAGE_GENERATOR'):
+			self.add_action_simple('generate-image', self.action_generate_image)
 		self.add_action_simple('open', self.action_open, ['<Ctrl>o'])
 		self.add_action_simple('tab_right', self.action_tab_right, ['<Ctrl>Tab'])
 		self.add_action_simple('tab_left', self.action_tab_left, ['<Ctrl><Shift>Tab'])
@@ -1014,6 +1016,53 @@ class DrWindow(Gtk.ApplicationWindow):
 
 	def action_reload(self, *args):
 		self.get_active_image().reload_from_disk()
+
+	def action_generate_image(self, action, *args):
+		"""Run an explicitly configured local script without sharing canvas data."""
+		from pathlib import Path
+
+		if not action.get_enabled():
+			return
+		script = Path(os.environ.get("DRAWING_IMAGE_GENERATOR", ""))
+		action.set_enabled(False)
+		application = self.get_application()
+
+		def failed():
+			if self.get_application() is application and application is not None:
+				self.reveal_message(_("Could not load the generated image."), True)
+
+		def finished(child, result):
+			action.set_enabled(True)
+			try:
+				ok, stdout, _stderr = child.communicate_utf8_finish(result)
+				if not ok or not child.get_successful():
+					failed()
+					return
+				if not stdout.strip():
+					return
+				path = Path(stdout.strip())
+				if (not path.is_absolute() or path.parent != script.parent
+						or path.is_symlink() or not path.is_file()
+						or path.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp")):
+					failed()
+					return
+			except (GLib.Error, ValueError, UnicodeError, OSError):
+				failed()
+				return
+			if self.get_application() is application and application is not None:
+				self.build_new_from_file(Gio.File.new_for_path(str(path)), False)
+
+		try:
+			if not script.is_absolute() or not script.is_file():
+				raise ValueError()
+			flags = Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_SILENCE
+			launcher = Gio.SubprocessLauncher.new(flags)
+			launcher.set_cwd(str(script.parent))
+			child = launcher.spawnv(["python3", "-I", "-X", "utf8", str(script)])
+			child.communicate_utf8_async(None, None, finished)
+		except (GLib.Error, ValueError, OSError):
+			action.set_enabled(True)
+			failed()
 
 	def action_open(self, *args):
 		"""Handle the result of an "open" file chooser dialog, and open it in
